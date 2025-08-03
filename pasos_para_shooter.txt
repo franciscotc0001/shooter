@@ -1,0 +1,31 @@
+Boris
+1-Crear la escena base con suelo y jugador FPS (Días 1-2)
+
+2-Implementar disparo con la clase Bullet (Días 3-4)
+
+3-Detectar colisiones entre balas y enemigos (Días 5-6)
+
+4-Crear HUD para mostrar vida y munición (Días 7-8)
+
+5-Mejorar controles del jugador y disparo (Días 9-10)
+
+6-Documentar funciones relacionadas al jugador y disparo (Días 11-12)
+
+7-Pulir, probar, empaquetar y documentar el proyecto (Días 13-14)
+
+
+Saul
+1-Crear la clase Enemy y colocar enemigos en la escena (Días 1-2)
+
+2-Programar IA básica para que los enemigos sigan al jugador (Días 3-4)
+
+3-Añadir vida a los enemigos y destruirlos cuando se agote (Días 5-6)
+
+4-Añadir sonidos para disparo, daño y muerte (Días 7-8)
+
+5-Agregar efectos visuales como flashes y explosiones (Días 9-10)
+
+6-Optimizar IA y pulir comportamiento de enemigos (Días 11-12)
+
+7-Pulir, probar, empaquetar y documentar el proyecto (Días 13-14)
+
